@@ -4,7 +4,7 @@ Student in Dobrich, Bulgaria, focused on full-stack .NET. I build complete web a
 
 ## Projects
 
-### [Plate](https://github.com/AntoanBG3/gymtracker)
+### [Plate](https://github.com/AntoanBG3/plate)
 
 Self-hosted training and nutrition tracker, used daily by my family and friends as an installed iPhone web app.
 
