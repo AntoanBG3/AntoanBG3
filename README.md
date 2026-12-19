@@ -40,14 +40,6 @@ School management system with separate views for administrators, teachers and st
 
 Grades, absences, weekly timetables with teacher, room and class conflict detection, and internal messaging.
 
-### [Crime and Punishment](https://github.com/AntoanBG3/crimeandpunishment)
-
-Text adventure set in Dostoevsky's St. Petersburg, with three playable protagonists.
-
-`Python` `Gemini API` `Textual`
-
-NPC dialogue and narration come from Gemini, with NPCs that remember past conversations and follow daily schedules. Authored text keeps the game playable offline.
-
 ## Security research
 
 **NetSupport School 14.10.** Static reverse engineering of the student client with Ghidra. I found a vulnerability and reported it to the vendor through coordinated disclosure; they confirmed it and are reserving a CVE that credits me as the finder. A write-up will follow once the fix ships.
