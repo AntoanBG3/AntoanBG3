@@ -4,26 +4,6 @@ Student in Dobrich, Bulgaria, focused on full-stack .NET. I build complete web a
 
 ## Projects
 
-### [Plate](https://github.com/AntoanBG3/plate)
-
-Self-hosted training and nutrition tracker, used daily by my family and friends as an installed iPhone web app.
-
-`.NET 10` `ASP.NET Core MVC` `EF Core` `PostgreSQL` `htmx` `Docker` `Playwright`
-
-- Workout logging with progression suggestions, configurable rest timer, and an offline queue, so sets logged without signal are never lost.
-- Food logging from plain text through an LLM, with nutrition values taken from a food database built from USDA, Open Food Facts and Bulgarian sources.
-- Calorie targets that adapt to the logged weight trend; English and Bulgarian UI; passkey sign-in.
-- Over 1,700 xUnit tests, including PostgreSQL integration tests on Testcontainers and Playwright end-to-end tests in Chromium and WebKit. CI on GitHub Actions gates builds, GHCR image publishing, and automated deploys.
-
-### [Kino](https://github.com/AntoanBG3/homeserver-kino)
-
-Self-hosted movie and TV hub with Bulgarian subtitle aggregation, AI translation, and Stremio addons.
-
-`.NET 10` `ASP.NET Core MVC` `EF Core` `PostgreSQL` `htmx` `Docker`
-
-- Bilingual English/Bulgarian discovery and forgiving Latin-to-Cyrillic search with unified ratings from IMDb, Letterboxd, Rotten Tomatoes, Metacritic and TMDB.
-- Parallel subtitle lookup across five providers with CP1251-to-UTF-8 recovery, context-windowed OpenRouter translation cached in PostgreSQL, and shareable friend links via the `bgPrevodach` Stremio addon.
-
 ### [Sklad.NET](https://github.com/AntoanBG3/Sklad.NET)
 
 Inventory management for a tyre shop.
