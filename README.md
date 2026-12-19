@@ -32,14 +32,6 @@ Inventory management for a tyre shop.
 
 Stock changes go through a movement ledger with optimistic concurrency, so simultaneous edits are detected instead of overwriting each other. Barcode lookup, purchase orders that book received stock, CSV and Excel export, role-based accounts and a Bulgarian/English UI.
 
-### [daskAL](https://github.com/AntoanBG3/daskAL)
-
-School management system with separate views for administrators, teachers and students.
-
-`.NET 9` `Blazor` `EF Core` `SQLite`
-
-Grades, absences, weekly timetables with teacher, room and class conflict detection, and internal messaging.
-
 ## Security research
 
 **NetSupport School 14.10.** Static reverse engineering of the student client with Ghidra. I found a vulnerability and reported it to the vendor through coordinated disclosure; they confirmed it and are reserving a CVE that credits me as the finder. A write-up will follow once the fix ships.
