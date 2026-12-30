@@ -18,10 +18,6 @@ Plate runs on .NET 10 with ASP.NET Core MVC, EF Core and PostgreSQL. The mobile 
 
 A tyre shop inventory app in Bulgarian and English. Staff can scan a barcode to find a tyre, see what's running low and receive deliveries against purchase orders. Every stock change records who made it, and the app flags conflicting edits when two people update the same record.
 
-### [VacationManager](https://github.com/AntoanBG3/zdravkopeychevviktor)
-
-A school project built with ASP.NET Core MVC and SQLite. Employees request time off, team leads review requests from their own teams, and the CEO handles approvals when a lead is away.
-
 ## Self-hosted tools
 
 I maintain two projects with matching Windows 98 interfaces for my home server. GitHub Actions runs their tests and publishes Docker images for both.
